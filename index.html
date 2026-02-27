@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexControl | Soluções Digitais</title>
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="top-header">
+
+  <div class="header-container">
+
+    <!-- LOGO -->
+    <div class="logo">NexControl</div>
+
+    <!-- PESQUISA -->
+    <form class="pesquisa" onsubmit="return pesquisar()">
+      <input type="text" id="campoPesquisa" placeholder="Pesquisar produtos...">
+      <button type="submit">🔍</button>
+    </form>
+
+    <nav class="menu">
+      <a href="index.html" title="Início">🏠</a>
+      <a href="loja.html" title="Loja">🛒</a>
+      <a href="blog.html" title="Blog">📰</a>
+      <a href="sobre.html" title="Sobre">ℹ️</a>
+      <a href="contato.html" title="Contato">📞</a>
+      <a href="login.html" class="btn-login" title="Login">👤</a>
+    </nav>
+  </div>
+
+
+</header>
+
+
+  <section class="categorias">
+    <div class="categorias-container">
+      <a href="funk.html">FUNK</a>
+      <a href="thrustmaster.html">THRUSTMASTER</a>
+      <a href="starwars.html">STAR WARS</a>
+      <a href="playstation.html">PLAYSTATION</a>
+      <a href="xbox.html">XBOX</a>
+      <a href="nintendo.html">NINTENDO</a>
+      <a href="colecionadores.html">COLECIONADORES</a>
+      <a href="novidades.html" class="novidades">NOVIDADES</a>
+    </div>
+  </section>
+
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Transformação Digital Inteligente</h1>
+    <p>
+      Soluções modernas para organização, controle e crescimento
+      de estabelecimentos que querem evoluir no mercado digital.
+    </p>
+    <a href="#" class="btn-primary">Começar Agora</a>
+    <a href="#" class="btn-secondary">Saiba Mais</a>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos">
+  <h2>Nossas Soluções</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Gestão Inteligente</h3>
+      <p>Sistemas completos para controle de estoque, vendas e organização.</p>
+    </div>
+
+    <div class="card">
+      <h3>Automação</h3>
+      <p>Processos automatizados para reduzir erros e aumentar produtividade.</p>
+    </div>
+
+    <div class="card">
+      <h3>Consultoria Digital</h3>
+      <p>Planejamento estratégico para modernizar seu estabelecimento.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre">
+  <div class="sobre-content">
+    <h2>Sobre a NexControl</h2>
+    <p>
+      A NexControl é especializada em transformação digital para empresas
+      que desejam modernizar seus processos e melhorar sua gestão.
+      Nosso objetivo é oferecer tecnologia acessível, eficiente e estratégica.
+    </p>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato">
+  <h2>Entre em Contato</h2>
+  <p>Email: contato@nexcontrol.com</p>
+  <p>Telefone: (19) 99999-0000</p>
+  <a href="#" class="btn-primary">Fale Conosco</a>
+</section>
+
+
+<script>
+  function pesquisar() {
+    let termo = document.getElementById("campoPesquisa").value.toLowerCase();
+
+    if (termo.includes("playstation")) {
+      window.location.href = "playstation.html";
+    }
+    else if (termo.includes("xbox")) {
+      window.location.href = "xbox.html";
+    }
+    else if (termo.includes("nintendo")) {
+      window.location.href = "nintendo.html";
+    }
+    else if (termo.includes("star wars")) {
+      window.location.href = "starwars.html";
+    }
+    else if (termo.includes("colecionador")) {
+      window.location.href = "colecionadores.html";
+    }
+    else {
+      alert("Produto não encontrado 😢");
+    }
+
+    return false;
+  }
+</script>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 NexControl - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>

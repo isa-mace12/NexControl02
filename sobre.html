@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Sobre - NexControl</title>
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+
+<header>
+  <div class="logo">NEX<span>CONTROL</span></div>
+  <!-- PESQUISA -->
+  <form class="pesquisa" onsubmit="return pesquisar()">
+    <input type="text" id="campoPesquisa" placeholder="Pesquisar produtos...">
+    <button type="submit">🔍</button>
+  </form>
+
+  <nav class="menu">
+    <a href="index.html" title="Início">🏠</a>
+    <a href="loja.html" title="Loja">🛒</a>
+    <a href="blog.html" title="Blog">📰</a>
+    <a href="sobre.html" title="Sobre">ℹ️</a>
+    <a href="contato.html" title="Contato">📞</a>
+    <a href="login.html" class="btn-login" title="Login">👤</a>
+  </nav>
+</header>
+
+<section class="pagina">
+  <h1>Sobre a NexControl</h1>
+
+  <p>
+    A NexControl nasceu com a missão de levar inovação e tecnologia
+    para o mundo gamer. Trabalhamos com produtos de alta qualidade
+    para oferecer a melhor experiência para jogadores casuais e profissionais.
+  </p>
+
+  <p>
+    Nossa paixão é conectar pessoas ao universo dos games com estilo,
+    desempenho e modernidade.
+  </p>
+
+</section>
+
+
+<script>
+  function pesquisar() {
+    let termo = document.getElementById("campoPesquisa").value.toLowerCase();
+
+    if (termo.includes("playstation")) {
+      window.location.href = "playstation.html";
+    }
+    else if (termo.includes("xbox")) {
+      window.location.href = "xbox.html";
+    }
+    else if (termo.includes("nintendo")) {
+      window.location.href = "nintendo.html";
+    }
+    else if (termo.includes("star wars")) {
+      window.location.href = "starwars.html";
+    }
+    else if (termo.includes("colecionador")) {
+      window.location.href = "colecionadores.html";
+    }
+    else {
+      alert("Produto não encontrado 😢");
+    }
+
+    return false;
+  }
+</script>
+
+</body>
+</html>

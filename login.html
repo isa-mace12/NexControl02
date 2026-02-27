@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - NexControl</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-container">
+
+        <div class="logo">NEX<span>CONTROL</span></div>
+
+        <!-- PESQUISA -->
+        <form class="pesquisa" onsubmit="return pesquisar()">
+            <input type="text" id="campoPesquisa" placeholder="Pesquisar produtos...">
+            <button type="submit">🔍</button>
+        </form>
+
+        <nav class="menu">
+            <a href="index.html">🏠</a>
+            <a href="loja.html">🛒</a>
+            <a href="blog.html">📰</a>
+            <a href="sobre.html">ℹ️</a>
+            <a href="contato.html">📞</a>
+            <a href="login.html" class="btn-login">👤</a>
+        </nav>
+
+    </div>
+</header>
+
+<section class="login-container">
+    <div class="login-box">
+        <h1>Entrar</h1>
+
+        <form>
+            <input type="email" placeholder="Seu Email" required>
+            <input type="password" placeholder="Sua Senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+
+        <p>Não tem conta? <a href="#">Cadastre-se</a></p>
+    </div>
+</section>
+
+<script>
+    function pesquisar() {
+        let termo = document.getElementById("campoPesquisa").value.toLowerCase();
+
+        if (termo.includes("playstation")) {
+            window.location.href = "playstation.html";
+        }
+        else if (termo.includes("xbox")) {
+            window.location.href = "xbox.html";
+        }
+        else if (termo.includes("nintendo")) {
+            window.location.href = "nintendo.html";
+        }
+        else if (termo.includes("star wars")) {
+            window.location.href = "starwars.html";
+        }
+        else if (termo.includes("colecionador")) {
+            window.location.href = "colecionadores.html";
+        }
+        else {
+            alert("Produto não encontrado 😢");
+        }
+
+        return false;
+    }
+</script>
+
+</body>
+</html>

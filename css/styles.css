@@ -1,0 +1,567 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    background: #0a0a0a;
+    padding: 15px 8%;
+    border-bottom: 1px solid #1f1f1f;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Logo esquerda | Menu direita */
+}
+
+/* LOGO */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffd000;
+}
+
+/* MENU DIREITA */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.menu a {
+    font-size: 22px;
+    text-decoration: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: linear-gradient(45deg, #0066ff, #6a00ff);
+    transform: scale(1.2);
+}
+
+/* BOTÃO LOGIN */
+.btn-login {
+    background: linear-gradient(45deg, #ff7b00, #6a00ff);
+}
+
+/* ================= SEARCH ================= */
+
+.search-box {
+    display: flex;
+    width: 280px;
+    background: #111;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #222;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: #1a1a1a;
+    color: white;
+    outline: none;
+}
+
+.search-box button {
+    background: #ffd000;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #ffaa00;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #1e3a8a, #6a00ff);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+/* BOTÕES */
+.btn-primary,
+.btn-secondary {
+    padding: 14px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin: 10px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #ff7b00, #ff3c00);
+}
+
+.btn-secondary {
+    background: linear-gradient(45deg, #0066ff, #6a00ff);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: scale(1.05);
+}
+
+/* ================= SERVIÇOS ================= */
+
+.servicos {
+    padding: 80px 8%;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 30px;
+    width: 280px;
+    border-radius: 20px;
+    transition: 0.3s;
+    border: 1px solid #222;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: linear-gradient(135deg, #0066ff, #6a00ff);
+}
+
+/* ================= LOJA ================= */
+
+.loja {
+    padding: 80px 8%;
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.produto {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 20px;
+    width: 250px;
+    transition: 0.3s;
+    border: 1px solid #222;
+}
+
+.produto img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.produto:hover {
+    transform: translateY(-10px);
+}
+
+/* ================= SOBRE ================= */
+
+.sobre {
+    padding: 80px 8%;
+    background: #111827;
+}
+
+.sobre-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* ================= CONTATO ================= */
+
+.contato {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #1e3a8a, #ff7b00);
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    padding: 20px;
+    background: #000;
+}
+
+/* ================= CATEGORIAS ================= */
+
+.categorias {
+    background: #111;
+    padding: 15px 0;
+    border-bottom: 1px solid #222;
+}
+
+.categorias-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.categorias a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    position: relative;
+}
+
+.categorias a:hover {
+    color: #ffd000;
+}
+
+.categorias a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #ffd000;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.categorias a:hover::after {
+    width: 100%;
+}
+
+/* Destaque para novidades */
+.novidades {
+    color: #ff3c00;
+}
+
+/* Primeira linha - 2 produtos */
+.linha-dupla {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Segunda linha - 5 produtos */
+.linha-cinco {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+/* Ajuste tamanho dos produtos */
+.produto {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #222;
+    transition: 0.3s;
+}
+
+.produto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* 2 produtos lado a lado */
+.linha-dupla {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* 1 produto centralizado */
+.linha-um {
+    display: flex;
+    justify-content: center;
+}
+
+/* Ajuste visual do produto */
+.produto {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #222;
+    transition: 0.3s;
+    width: 280px;
+}
+
+.produto img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.produto img {
+    width: 200px;
+    height: 200px;       /* altura fixa */
+    object-fit: cover;   /* mantém proporção e corta o excesso */
+    border-radius: 10px; /* opcional, deixa mais bonito */
+}
+
+.loja {
+    text-align: center;
+    padding: 40px;
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.produto {
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+    width: 260px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: scale(1.05);
+}
+
+.produto img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.produto h3 {
+    font-size: 16px;
+    margin: 15px 0;
+}
+
+.produto p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #00ff88;
+}
+
+.produto img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;  /* muda aqui */
+    background-color: #111; /* evita fundo branco feio */
+    border-radius: 10px;
+}
+
+
+/* Área da pesquisa */
+.pesquisa {
+    display: flex;
+    align-items: center;
+}
+
+/* Campo de texto */
+.pesquisa input {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 25px 0 0 25px;
+    outline: none;
+    width: 200px;
+    font-size: 14px;
+}
+
+/* Botão */
+.pesquisa button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 25px 25px 0;
+    background: linear-gradient(45deg, #00ff88, #00ccff);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.pesquisa button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #00ff88;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f0f0f;
+    color: white;
+    margin: 0;
+}
+
+header {
+    background: #111;
+    padding: 15px 40px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #00ff88;
+}
+
+/* FORMULÁRIO */
+.pagina {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.form-contato {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-contato input,
+.form-contato textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.form-contato button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #00ff88, #00ccff);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-contato button:hover {
+    transform: scale(1.05);
+}
+
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    padding: 15px 40px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #00ff88;
+}
+
+/* LOGIN */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.login-box {
+    background: #111;
+    padding: 40px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,255,136,0.2);
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #00ff88, #00ccff);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    transform: scale(1.05);
+}
+
+.login-box a {
+    color: #00ff88;
+    text-decoration: none;
+}
